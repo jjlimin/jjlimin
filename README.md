@@ -45,7 +45,7 @@ With a background spanning backend systems, cloud infrastructure, and UI/UX prod
 ---
 
 ### 📫 Connect With Me
-* **LinkedIn:** [[linkedin.com/in/your-handle](https://linkedin.com)](https://www.linkedin.com/in/alfredolimin/)
+* **LinkedIn:** [[linkedin.com/in/alfredolimin](https://linkedin.com)](https://www.linkedin.com/in/alfredolimin/)
 
 <!--
 **jjlimin/jjlimin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
