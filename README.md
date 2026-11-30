@@ -1,6 +1,7 @@
-## Hi, I'm Alfredo 👋
+### Hi, I'm Alfredo 👋
+# Welcome to my Software Garage 🛠️
 
-A recent **Computer Science graduate** (B.Sc., President's List) passionate about **Software Engineering** and **Applied AI**. 
+I'm a recent **Computer Science graduate** (B.Sc., President's List) passionate about **Software Engineering** and **Applied AI**. 
 
 With a background spanning backend systems, cloud infrastructure, and UI/UX product design, I love tackling real-world bottlenecks and building reliable, end-to-end solutions from architecture to interface.
 
@@ -30,9 +31,10 @@ With a background spanning backend systems, cloud infrastructure, and UI/UX prod
 **Databases, Cloud & Design**  
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+
 
 ---
 
