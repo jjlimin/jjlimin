@@ -1,9 +1,17 @@
 ### Hi, I'm Alfredo 👋
 # Welcome to my Software Garage 🛠️
 
-I'm a recent **Computer Science graduate** (B.Sc., President's List) passionate about **Software Engineering** and **Applied AI**. 
+I'm a recent **Computer Science graduate** (B.Sc., President's List) passionate about **Software Engineering**, **Solutions Engineering** and **Applied AI**. 
 
-With a background spanning backend systems, cloud infrastructure, and UI/UX product design, I love tackling real-world bottlenecks and building reliable, end-to-end solutions from architecture to interface.
+With a background spanning backend systems, web development, cloud infrastructure, and UI/UX product design, I love understanding how people actually work, tackling real-world bottlenecks and building reliable, end-to-end solutions from architecture to interface.
+
+---
+
+### 🧩 What I Do
+* **Build:** Full-stack web apps and backend services, from REST APIs and databases to React front ends, deployed to the cloud.
+* **Bridge:** Translate business and user requirements into clear technical solutions, working between users, product and engineering.
+* **Troubleshoot:** Dig into logs, debug across the stack, and find the root cause, not just the symptom.
+* **Ship & Iterate:** Get solutions into real users' hands, gather feedback, and keep improving them.
 
 ---
 
@@ -35,6 +43,12 @@ With a background spanning backend systems, cloud infrastructure, and UI/UX prod
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
+
+---
+
+### 🚀 Selected Projects
+* **Music Ministry Organizer** (React · FastAPI · AWS): I analyzed a church music team's weekly workflow and replaced scattered group chats and manual prep with a role-based web app. It runs in production and the team uses it every week.
+* **Code Animator** (Python · OpenAI · AWS): A serverless pipeline that turns code into animated explainer videos, using LLM-generated JSON animation scripts.
 
 ---
 
